@@ -1,0 +1,131 @@
+:root {
+  /* Microsoft Fluent Design Color Palette */
+  /* Primary Brand (Signature Blue) */
+  --fluent-blue-10: #0078D4; /* Core */
+  --fluent-blue-20: #0086F0; /* Hover */
+  --fluent-blue-30: #005A9E; /* Pressed */
+  
+  /* Neutrals */
+  --fluent-neutral-10: #FFFFFF; /* White */
+  --fluent-neutral-20: #F3F2F1; /* Subtle Gray Background */
+  --fluent-neutral-30: #EDEBE9; /* Borders/Separators */
+  --fluent-neutral-40: #E1DFDD;
+  --fluent-neutral-50: #D2D0CE;
+  --fluent-neutral-60: #C8C6C4;
+  --fluent-neutral-70: #A19F9D;
+  --fluent-neutral-80: #605E5C; /* Secondary Text */
+  --fluent-neutral-90: #323130; /* Primary Text */
+  --fluent-neutral-100: #201F1E;
+
+  /* Status Colors */
+  --fluent-success: #107C10;
+  --fluent-error: #A4262C;
+  --fluent-warning: #D83B01;
+
+  /* Elevation (Depth/Shadows) */
+  --fluent-depth-4: 0 1.6px 3.6px 0 rgba(0,0,0,0.132), 0 0.3px 0.9px 0 rgba(0,0,0,0.108);
+  --fluent-depth-8: 0 3.2px 7.2px 0 rgba(0,0,0,0.132), 0 0.6px 1.8px 0 rgba(0,0,0,0.108);
+  --fluent-depth-16: 0 6.4px 14.4px 0 rgba(0,0,0,0.132), 0 1.2px 3.6px 0 rgba(0,0,0,0.108);
+
+  /* Border Radii */
+  --fluent-radius-sm: 2px;
+  --fluent-radius-md: 4px;
+  --fluent-radius-lg: 8px; /* Used for newer Fluent 2 */
+
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', sans-serif;
+  color: var(--fluent-neutral-90);
+  background-color: var(--fluent-neutral-20);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Base Acrylic Effect (for sidebars, modals) */
+.fluent-acrylic {
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+/* Common Fluent Components */
+.fluent-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: var(--fluent-radius-md);
+  cursor: pointer;
+  transition: all 0.1s ease-in-out;
+  border: 1px solid transparent;
+  outline: none;
+}
+
+.fluent-button-primary {
+  background-color: var(--fluent-blue-10);
+  color: white;
+  border: 1px solid var(--fluent-blue-10);
+}
+
+.fluent-button-primary:hover {
+  background-color: var(--fluent-blue-20);
+  border-color: var(--fluent-blue-20);
+  box-shadow: var(--fluent-depth-4);
+}
+
+.fluent-button-primary:active {
+  background-color: var(--fluent-blue-30);
+  border-color: var(--fluent-blue-30);
+  transform: scale(0.98);
+}
+
+.fluent-button-secondary {
+  background-color: var(--fluent-neutral-10);
+  color: var(--fluent-neutral-90);
+  border: 1px solid var(--fluent-neutral-60);
+}
+
+.fluent-button-secondary:hover {
+  background-color: var(--fluent-neutral-20);
+}
+
+.fluent-button-secondary:active {
+  background-color: var(--fluent-neutral-30);
+  transform: scale(0.98);
+}
+
+.fluent-input {
+  width: 100%;
+  padding: 6px 12px;
+  font-size: 14px;
+  font-family: inherit;
+  color: var(--fluent-neutral-90);
+  background-color: var(--fluent-neutral-10);
+  border: 1px solid var(--fluent-neutral-60);
+  border-radius: var(--fluent-radius-md);
+  transition: border-color 0.1s;
+}
+
+.fluent-input:focus {
+  outline: none;
+  border-color: var(--fluent-blue-10);
+  border-bottom: 2px solid var(--fluent-blue-10);
+  padding-bottom: 5px; /* Adjust for thicker border */
+}
+
+/* Card Container */
+.fluent-card {
+  background-color: var(--fluent-neutral-10);
+  border-radius: var(--fluent-radius-lg);
+  box-shadow: var(--fluent-depth-8);
+  padding: 24px;
+}

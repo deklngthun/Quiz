@@ -1,0 +1,5 @@
+src/App.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/pages/ActiveQuiz.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/pages/MakerDashboard.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/pages/QuizEditor.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/pages/QuizResult.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
